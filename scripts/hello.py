@@ -17,7 +17,7 @@ df = spark.read.csv("/opt/spark/work-dir/data/CAvideos.csv", header=True, inferS
 
 df.show(10)
 
-df.write.mode("overwrite").csv("s3a://yt-data-pipeline-bronze-soyat/youtube/raw_statistics")
+df.write.mode("overwrite").csv("s3a://~ /youtube/raw_statistics")
 
 
 print('----------------------------------------------------------------')
